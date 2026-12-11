@@ -1,0 +1,7 @@
+{
+  "name": "verifySmsCode",
+  "dependencies": {},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

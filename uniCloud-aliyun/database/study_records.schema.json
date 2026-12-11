@@ -1,0 +1,101 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "title", "content", "type","update_time", "start_time", "end_time", "urgency_level", "importance_level", "difficulty_level", "willingness"],
+    "permission": {
+        "read": "true",
+        "create": "true",
+        "update": "true",
+        "delete": "true"
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "用户ID，用于关联用户"
+        },
+        "title": {
+            "bsonType": "string",
+            "description": "标题",
+            "maxLength": 30
+        },
+        "content": {
+            "bsonType": "string",
+            "description": "记录内容",
+            "maxLength": 500
+        },
+        "type": {
+            "bsonType": "string",
+            "description": "类型，如'学习计划'、'作业清单'等",
+            "enum": ["学习计划", "作业清单"]
+        },
+        "subject": {
+            "bsonType": "string",
+            "description": "学科名称（仅作业清单使用）",
+            "maxLength": 50,
+            "required": false
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "创建时间"
+        },
+        "start_time": {
+            "bsonType": "timestamp",
+            "description": "开始时间"
+        },
+        "end_time": {
+            "bsonType": "timestamp",
+            "description": "截止时间"
+        },
+        "urgency_level": {
+            "bsonType": "int",
+            "description": "紧急程度（1-5）",
+            "minimum": 1,
+            "maximum": 5
+        },
+        "importance_level": {
+            "bsonType": "int",
+            "description": "重要程度（1-5）",
+            "minimum": 1,
+            "maximum": 5
+        },
+        "difficulty_level": {
+            "bsonType": "int",
+            "description": "完成难度（1-5）",
+            "minimum": 1,
+            "maximum": 5
+        },
+        "willingness": {
+            "bsonType": "int",
+            "description": "完成意愿（1-5）",
+            "minimum": 1,
+            "maximum": 5
+        },
+        "status": {
+            "bsonType": "int",
+            "description": "完成状态（0-未完成，1-已完成，2-延期完成）",
+            "minimum": 0,
+            "maximum": 2,
+            "defaultValue": 0
+        },
+        "complete_time": {
+            "bsonType": "timestamp",
+            "description": "完成时间，仅在任务完成时记录",
+            "required": false
+        },
+        "update_time": {
+            "bsonType": "timestamp",
+            "description": "更新时间"
+        },
+        "goal_ids": {
+            "bsonType": "array",
+            "description": "关联的目标ID列表",
+            "items": {
+                "bsonType": "string",
+                "foreignKey": "future_goals._id"
+            },
+            "required": false
+        }
+    }
+} 

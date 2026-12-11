@@ -1,0 +1,56 @@
+{
+    "bsonType": "object",
+    "required": ["admin_id", "password", "status"],
+    "permission": {
+        "read": true,
+        "create": false,
+        "update": true,
+        "delete": false
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "admin_id": {
+            "bsonType": "string",
+            "description": "管理员账号",
+            "pattern": "^adminCN818_\\d{3}$",
+            "uniqueItems": true
+        },
+        "password": {
+            "bsonType": "string",
+            "description": "管理员口令",
+            "minLength": 8
+        },
+        "status": {
+            "bsonType": "int",
+            "description": "状态：0-禁用，1-启用",
+            "minimum": 0,
+            "maximum": 1,
+            "defaultValue": 1
+        },
+        "remark": {
+            "bsonType": "string",
+            "description": "备注说明",
+            "defaultValue": ""
+        },
+        "last_login_time": {
+            "bsonType": "timestamp",
+            "description": "最后登录时间"
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "创建时间",
+            "defaultValue": {
+                "$env": "now"
+            }
+        },
+        "update_time": {
+            "bsonType": "timestamp",
+            "description": "更新时间",
+            "defaultValue": {
+                "$env": "now"
+            }
+        }
+    }
+} 

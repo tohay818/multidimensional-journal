@@ -1,0 +1,36 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "post_id", "create_time"],
+    "permission": {
+        "read": true,
+        "create": true,
+        "delete": true
+    },
+    "properties": {
+        "user_id": {
+            "bsonType": "string",
+            "description": "点赞用户ID"
+        },
+        "post_id": {
+            "bsonType": "string",
+            "description": "被点赞的帖子ID"
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "点赞时间"
+        }
+    },
+    "indexes": [{
+        "IndexName": "user_post_unique",
+        "MgoKeySchema": {
+            "MgoIndexKeys": [{
+                "Name": "user_id",
+                "Direction": 1
+            }, {
+                "Name": "post_id",
+                "Direction": 1
+            }],
+            "MgoIsUnique": true
+        }
+    }]
+}

@@ -1,0 +1,69 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "title", "content", "type", "update_time"],
+    "permission": {
+        "read": "true",
+        "create": "true",
+        "update": "true",
+        "delete": "true"
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "用户ID，用于关联用户"
+        },
+        "title": {
+            "bsonType": "string",
+            "description": "标题",
+            "maxLength": 30
+        },
+        "content": {
+            "bsonType": "string",
+            "description": "内容",
+            "maxLength": 2000
+        },
+        "type": {
+            "bsonType": "string",
+            "description": "记录类型"
+        },
+        "emotions": {
+            "bsonType": "array",
+            "description": "情绪标签（仅想法随记）",
+            "items": {
+                "bsonType": "string"
+            }
+        },
+        "reflection_type": {
+            "bsonType": "string",
+            "description": "反思类型（仅反思总结）"
+        },
+        "stage": {
+            "bsonType": "string",
+            "description": "反思阶段/类型（仅反思总结）"
+        },
+        "images": {
+            "bsonType": "array",
+            "description": "图片列表",
+            "items": {
+                "bsonType": "string"
+            }
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "创建时间"
+        },
+        "update_time": {
+            "bsonType": "timestamp",
+            "description": "更新时间"
+        },
+        "satisfaction_score": {
+            "bsonType": "int",
+            "description": "满意程度评分（仅反思总结）",
+            "minimum": 0,
+            "maximum": 5
+        }
+    }
+} 

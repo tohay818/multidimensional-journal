@@ -1,0 +1,53 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "post_id", "content", "create_time"],
+    "permission": {
+        "read": true,
+        "create": true,
+        "update": true,
+        "delete": true
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "评论用户ID"
+        },
+        "post_id": {
+            "bsonType": "string",
+            "description": "被评论的帖子ID"
+        },
+        "content": {
+            "bsonType": "string",
+            "description": "评论内容",
+            "maxLength": 500
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "评论时间"
+        },
+        "reply_to": {
+            "bsonType": "string",
+            "description": "回复的评论ID，如果是直接评论帖子则为null",
+            "required": false
+        },
+        "post_user_id": {
+            "bsonType": "string",
+            "description": "帖子作者ID"
+        }
+    },
+    "indexes": [{
+        "IndexName": "post_time_idx",
+        "MgoKeySchema": {
+            "MgoIndexKeys": [{
+                "Name": "post_id",
+                "Direction": 1
+            }, {
+                "Name": "create_time",
+                "Direction": -1
+            }]
+        }
+    }]
+}

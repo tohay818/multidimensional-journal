@@ -1,0 +1,48 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "type", "subject", "status", "update_time"],
+    "permission": {
+        "read": true,
+        "create": true,
+        "update": true,
+        "delete": true
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "用户ID，用于关联用户"
+        },
+        "type": {
+            "bsonType": "string",
+            "description": "运动记录/乐跑规划"
+        },
+        "subject": {
+            "bsonType": "string",
+            "description": "运动类型，如跑步、游泳等"
+        },
+        "status": {
+            "bsonType": "string",
+            "description": "运动状态：start-开始运动，end-结束运动",
+            "enum": ["start", "end"]
+        },
+        "duration": {
+            "bsonType": "int",
+            "description": "运动时长（秒），仅在结束运动时记录"
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "创建时间，也是运动开始时间"
+        },
+        "end_time": {
+            "bsonType": "timestamp",
+            "description": "运动结束时间，仅在结束运动时记录"
+        },
+        "update_time": {
+            "bsonType": "timestamp",
+            "description": "更新时间"
+        }
+    }
+}

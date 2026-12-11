@@ -1,0 +1,10 @@
+{
+  "name": "ocrRecognize",
+  "version": "1.0.0",
+  "description": "OCR recognition cloud function",
+  "main": "index.js",
+  "dependencies": {
+    "@alicloud/pop-core": "^1.7.12"
+  },
+  "extensions": {}
+}

@@ -1,0 +1,38 @@
+<svg width="402" height="248" viewBox="0 0 402 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_di_188_281)">
+<rect y="-43" width="402" height="276" rx="41" fill="url(#paint0_angular_188_281)"/>
+<mask id="mask0_188_281" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="-43" width="402" height="276">
+<rect y="-43" width="402" height="276" rx="41" fill="url(#paint1_angular_188_281)"/>
+</mask>
+<g mask="url(#mask0_188_281)">
+</g>
+</g>
+<defs>
+<filter id="filter0_di_188_281" x="-10.9" y="-63" width="423.8" height="310.9" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="5.45"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_188_281"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_188_281" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="-20"/>
+<feGaussianBlur stdDeviation="30.9"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.992285 0 0 0 0 0.817812 0 0 0 0 0.817812 0 0 0 0.46 0"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_188_281"/>
+</filter>
+<radialGradient id="paint0_angular_188_281" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(201 95) rotate(90) scale(138 201)">
+<stop stop-color="#F18744"/>
+<stop offset="0.525" stop-color="#EC96B7" stop-opacity="0.72"/>
+<stop offset="1" stop-color="#FACC5B"/>
+</radialGradient>
+<radialGradient id="paint1_angular_188_281" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(201 95) rotate(90) scale(138 201)">
+<stop stop-color="#F18744"/>
+<stop offset="0.525" stop-color="#EC96B7" stop-opacity="0.72"/>
+<stop offset="1" stop-color="#FACC5B"/>
+</radialGradient>
+</defs>
+</svg>

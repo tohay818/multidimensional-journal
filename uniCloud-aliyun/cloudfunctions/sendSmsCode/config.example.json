@@ -1,0 +1,6 @@
+{
+  "accessKeyId": "YOUR_ALIYUN_ACCESS_KEY_ID",
+  "accessKeySecret": "YOUR_ALIYUN_ACCESS_KEY_SECRET",
+  "signName": "YOUR_SMS_SIGN_NAME",
+  "templateCode": "YOUR_SMS_TEMPLATE_CODE"
+}

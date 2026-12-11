@@ -1,0 +1,115 @@
+{
+	"bsonType": "object",
+	"required": ["user_id", "selfintro", "interests", "requireGender", "requireAge", "requireConstellation", "requireSchool", "requireEducation", "requireMajor", "requireMbti", "requireInterests"],
+	"permission": {
+		"read": true,
+		"create": true,
+		"update": true,
+		"delete": true
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"user_id": {
+			"bsonType": "string",
+			"description": "关联的用户ID",
+			"foreignKey": "users._id"
+		},
+		"selfintro": {
+			"bsonType": "string",
+			"description": "自我介绍",
+			"defaultValue": "",
+			"maxLength": 100
+		},
+		"interests": {
+			"bsonType": "array",
+			"description": "兴趣爱好标签",
+			"defaultValue": [],
+			"maxItems": 3,
+			"minItems": 1,
+			"uniqueItems": true,
+			"items": {
+				"bsonType": "string"
+			}
+		},
+		"requireGender": {
+			"bsonType": "string",
+			"description": "期望性别",
+			"defaultValue": ""
+		},
+		"requireAge": {
+			"bsonType": "string",
+			"description": "期望年龄",
+			"defaultValue": ""
+		},
+		"requireConstellation": {
+			"bsonType": "string",
+			"description": "期望星座",
+			"defaultValue": ""
+		},
+		"requireSchool": {
+			"bsonType": "string",
+			"description": "期望学校",
+			"defaultValue": ""
+		},
+		"requireEducation": {
+			"bsonType": "string",
+			"description": "期望学历",
+			"defaultValue": ""
+		},
+		"requireMajor": {
+			"bsonType": "string",
+			"description": "期望专业",
+			"defaultValue": ""
+		},
+		"requireMbti": {
+			"bsonType": "string",
+			"description": "期望MBTI",
+			"defaultValue": ""
+		},
+		"requireInterests": {
+			"bsonType": "array",
+			"description": "期望兴趣爱好",
+			"defaultValue": [],
+			"maxItems": 3,
+			"minItems": 1,
+			"uniqueItems": true,
+			"items": {
+				"bsonType": "string"
+			}
+		},
+		"matched_partners": {
+			"bsonType": "array",
+			"description": "匹配成功的搭子记录",
+			"defaultValue": [],
+			"items": {
+				"bsonType": "object",
+				"properties": {
+					"partner_id": {
+						"bsonType": "string",
+						"description": "搭子的用户ID"
+					},
+					"match_time": {
+						"bsonType": "timestamp",
+						"description": "匹配成功时间"
+					}
+				}
+			}
+		},
+		"create_time": {
+			"bsonType": "timestamp",
+			"description": "创建时间",
+			"defaultValue": {
+				"$env": "now"
+			}
+		},
+		"update_time": {
+			"bsonType": "timestamp",
+			"description": "更新时间",
+			"defaultValue": {
+				"$env": "now"
+			}
+		}
+	}
+} 

@@ -1,0 +1,55 @@
+{
+    "sms_codes": {
+        "bsonType": "object",
+        "required": ["phone", "code", "create_time", "expire_time", "status"],
+        "permission": {
+            "read": false,
+            "create": true,
+            "update": true,
+            "delete": false
+        },
+        "properties": {
+            "_id": {
+                "description": "ID，系统自动生成"
+            },
+            "phone": {
+                "bsonType": "string",
+                "description": "手机号"
+            },
+            "code": {
+                "bsonType": "string",
+                "description": "验证码"
+            },
+            "create_time": {
+                "bsonType": "timestamp",
+                "description": "创建时间"
+            },
+            "expire_time": {
+                "bsonType": "timestamp",
+                "description": "过期时间，默认5分钟后过期"
+            },
+            "status": {
+                "bsonType": "int",
+                "description": "验证码状态：0-未使用，1-已使用，2-已过期",
+                "minimum": 0,
+                "maximum": 2
+            },
+            "verify_time": {
+                "bsonType": "timestamp",
+                "description": "验证时间"
+            },
+            "ip": {
+                "bsonType": "string",
+                "description": "发送验证码时的IP地址"
+            },
+            "device_id": {
+                "bsonType": "string",
+                "description": "设备ID"
+            },
+            "platform": {
+                "bsonType": "string",
+                "description": "发送平台：app/h5/mp-weixin等"
+            }
+        }
+    }
+}

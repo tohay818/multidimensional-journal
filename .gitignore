@@ -1,0 +1,9 @@
+# Local secrets
+/config.js
+uniCloud-aliyun/cloudfunctions/*/config.json
+
+# HBuilderX / build output
+unpackage/
+.hbuilderx/
+node_modules/
+*.keystore

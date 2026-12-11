@@ -1,0 +1,39 @@
+{
+    "bsonType": "object",
+    "required": ["user_id","updateTime"],
+    "permission": {
+        "read": true,
+        "create": true,
+        "update": true,
+        "delete": false
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "用户ID，关联users表",
+            "foreignKey": "users._id"
+        },
+        "enable_smart_matching": {
+            "bsonType": "bool",
+            "description": "是否启用智能搭子匹配",
+            "defaultValue": false
+        },
+        "createTime": {
+            "bsonType": "timestamp",
+            "description": "创建时间",
+            "defaultValue": {
+                "$env": "now"
+            }
+        },
+        "updateTime": {
+            "bsonType": "timestamp",
+            "description": "更新时间",
+            "defaultValue": {
+                "$env": "now"
+            }
+        }
+    }
+} 

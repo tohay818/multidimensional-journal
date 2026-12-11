@@ -1,0 +1,48 @@
+{
+    "bsonType": "object",
+    "required": ["version", "downloadUrl"],
+    "permission": {
+        "read": true,
+        "create": "auth.uid != null",
+        "update": "auth.uid != null",
+        "delete": "auth.uid != null"
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "version": {
+            "bsonType": "string",
+            "description": "版本号，例如：1.0.0",
+            "pattern": "^\\d+\\.\\d+\\.\\d+$"
+        },
+        "downloadUrl": {
+            "bsonType": "string",
+            "description": "下载地址",
+            "pattern": "^https?:\\/\\/.+"
+        },
+        "updateLog": {
+            "bsonType": "string",
+            "description": "更新日志",
+            "defaultValue": ""
+        },
+        "forceUpdate": {
+            "bsonType": "bool",
+            "description": "是否强制更新",
+            "defaultValue": false
+        },
+        "platform": {
+            "bsonType": "string",
+            "description": "平台",
+            "enum": ["android", "ios"],
+            "defaultValue": "android"
+        },
+        "createDate": {
+            "bsonType": "timestamp",
+            "description": "创建时间",
+            "defaultValue": {
+                "$env": "now"
+            }
+        }
+    }
+} 

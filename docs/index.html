@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>多维账本官网</title>
+<link rel="icon" href="images/logo.png">
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f8f8f8; color: #333; font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+  a { color: inherit; }
+  .nav-bar { position: fixed; top: 0; left: 0; right: 0; height: 60px; background: #fff; display: flex; align-items: center; padding: 0 20px; box-shadow: 0 2px 4px rgba(0,0,0,.1); z-index: 100; }
+  .nav-bar img { height: 40px; margin-right: 10px; }
+  .nav-bar .title { font-size: 20px; font-weight: bold; }
+  .nav-bar a { margin-left: 10px; color: #007AFF; text-decoration: none; }
+  main { padding-top: 60px; }
+  .notice { background: #fff7e6; color: #8a5a00; text-align: center; padding: 10px 20px; font-size: 14px; }
+  .banner { padding: 60px 20px; text-align: center; background: #fff; }
+  .slogan { font-size: 28px; font-weight: bold; line-height: 1.4; margin: 0 0 20px; }
+  .sub-slogan { font-size: 20px; color: #666; margin: 0 0 20px; }
+  .intro { font-size: 16px; color: #666; line-height: 1.6; max-width: 800px; margin: 0 auto 30px; }
+  .btn { background: #007AFF; color: #fff; padding: 12px 40px; border-radius: 25px; font-size: 18px; text-decoration: none; display: inline-block; transition: all .3s ease; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,122,255,.3); }
+  .features { padding: 40px 20px; display: flex; flex-wrap: wrap; justify-content: space-around; max-width: 1200px; margin: 0 auto; }
+  .feature-item { width: 90%; margin: 20px 0; padding: 30px; background: #fff; border-radius: 15px; box-shadow: 0 2px 10px rgba(0,0,0,.05); transition: all .3s ease; }
+  .feature-item:hover { transform: translateY(-5px); box-shadow: 0 8px 20px rgba(0,0,0,.1); }
+  .feature-item h3 { font-size: 22px; margin: 0 0 15px; }
+  .feature-item p { font-size: 16px; color: #666; line-height: 1.6; margin: 0 0 10px; }
+  .section-title { font-size: 24px; font-weight: bold; text-align: center; margin: 0 0 30px; }
+  .why-us { padding: 40px 20px; background: #fff; }
+  .advantages { max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-around; }
+  .advantage-item { width: 30%; min-width: 240px; padding: 20px; text-align: center; }
+  .advantage-item h3 { font-size: 18px; margin: 0 0 10px; }
+  .advantage-item p { font-size: 14px; color: #666; line-height: 1.6; margin: 0; }
+  .testimonials { padding: 40px 20px; }
+  .testimonial-list { max-width: 800px; margin: 0 auto; }
+  .testimonial-item { background: #fff; padding: 20px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 2px 8px rgba(0,0,0,.05); }
+  .testimonial-item p { font-size: 16px; line-height: 1.6; margin: 0 0 10px; }
+  .testimonial-item span { display: block; font-size: 14px; color: #999; text-align: right; }
+  .download-section { padding: 60px 20px; text-align: center; background: #fff; }
+  .download-section .section-title { margin-bottom: 30px; }
+  .download-section .btn { padding: 15px 50px; border-radius: 30px; font-size: 20px; }
+  footer { text-align: center; padding: 16px; color: #999; font-size: 14px; }
+  footer a { color: #999; }
+</style>
+</head>
+<body>
+  <header class="nav-bar">
+    <img src="images/logo.png" alt="多维账本 logo">
+    <span class="title">多维账本</span>
+    <a href="https://www.cqu.edu.cn/">重庆大学</a>
+  </header>
+
+  <main>
+    <div class="notice">本页面为项目原官网的存档。App 已停止分发，源代码与项目资料见 GitHub 仓库。</div>
+
+    <section class="banner">
+      <h1 class="slogan">🌟 大学生活太复杂？「多维账本」一键承包你的所有需求！🌟</h1>
+      <p class="sub-slogan">从"手忙脚乱"到"六边形战士"，你只差一个App！</p>
+      <p class="intro">上课赶DDL、熬夜写论文、体测愁秃头、月底吃泡面……大学生活总在"崩溃边缘"？别慌！「多维账本」——你的全能校园生活管家，学习、健康、财务、社交四大维度全面开挂，让你轻松拿捏高质量大学日常！</p>
+      <a class="btn" href="https://github.com/tohay818/multidimensional-journal">查看项目</a>
+    </section>
+
+    <section class="features">
+      <div class="feature-item">
+        <h3>📌 学业卷王模式</h3>
+        <p>• 学习账：作业清单+学习计划，一键生成专属学习进度条</p>
+        <p>• 智能分析：追踪学习时长分布、计划完成情况，AI智能建议</p>
+      </div>
+      <div class="feature-item">
+        <h3>🏃 体测逆袭神器</h3>
+        <p>• 运动账：多种运动类型选择+数据记录，体测及格线轻松跨过</p>
+        <p>• 作息账：记录三餐营养、分析睡眠质量，熬夜党变身早睡战神</p>
+      </div>
+      <div class="feature-item">
+        <h3>💰 省钱理财福音</h3>
+        <p>• 财务账：收支明细+预算预警，月底不再"泡面续命"</p>
+        <p>• 智能分析：消费趋势追踪，奶茶自由不是梦</p>
+      </div>
+      <div class="feature-item">
+        <h3>🎉 社交天花板</h3>
+        <p>• 智能搭子匹配：自习搭子、饭搭子、乐跑搭子一键匹配</p>
+        <p>• 热梗排名+社区分享：校园趣事、话题讨论，C位出道当"梗王"</p>
+      </div>
+    </section>
+
+    <section class="why-us">
+      <h2 class="section-title">✨ 为什么选择「多维账本」？</h2>
+      <div class="advantages">
+        <div class="advantage-item"><h3>数据控狂喜</h3><p>周报、月报一键导出，学习时长、运动频率、睡眠质量全用图表说话！</p></div>
+        <div class="advantage-item"><h3>懒癌克星</h3><p>Deadline智能提醒+待办置顶，专治"拖延晚期"，ddl战神就是你！</p></div>
+        <div class="advantage-item"><h3>社交牛杂症</h3><p>既能安静记账，又能嗨翻社区，i人e人全适配！</p></div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <h2 class="section-title">📢 用户真实评价</h2>
+      <div class="testimonial-list">
+        <div class="testimonial-item"><p>"体测800米从6分钟到4分半，乐跑规划救我狗命！"</p><span>—— 某不愿透露姓名的体育渣</span></div>
+        <div class="testimonial-item"><p>"用它记录开支后，我居然攒钱去了音乐节！！"</p><span>—— 月光族逆袭代表</span></div>
+        <div class="testimonial-item"><p>"社区热梗比教务处通知还及时，笑到室友以为我疯了……"</p><span>—— 5G冲浪选手</span></div>
+      </div>
+    </section>
+
+    <section class="download-section">
+      <h2 class="section-title">🚀 了解项目的代码与过程文档等更多内容</h2>
+      <a class="btn" href="https://github.com/tohay818/multidimensional-journal">前往 GitHub 仓库</a>
+    </section>
+  </main>
+
+  <footer>重庆大学大学生科研训练计划（SRTP）项目 · <a href="https://github.com/tohay818/multidimensional-journal">GitHub</a></footer>
+</body>
+</html>

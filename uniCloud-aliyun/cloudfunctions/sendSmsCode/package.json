@@ -1,0 +1,7 @@
+{
+  "name": "sendSmsCode",
+  "dependencies": {"@alicloud/pop-core": "^1.7.12"},
+  "extensions": {
+    "uni-cloud-jql": {}
+  }
+}

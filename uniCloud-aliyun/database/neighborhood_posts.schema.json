@@ -1,0 +1,93 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "title", "content", "category", "create_time"],
+    "permission": {
+        "read": true,
+        "create": true,
+        "update": true,
+        "delete": true
+    },
+    "properties": {
+        "user_id": {
+            "bsonType": "string",
+            "description": "发帖用户ID"
+        },
+        "title": {
+            "bsonType": "string",
+            "description": "帖子标题",
+            "maxLength": 100
+        },
+        "content": {
+            "bsonType": "string",
+            "description": "帖子内容",
+            "maxLength": 5000
+        },
+        "category": {
+            "bsonType": "string",
+            "description": "帖子分类",
+            "enum": ["校园趣事", "话题讨论", "兴趣专区"]
+        },
+        "school": {
+            "bsonType": "string",
+            "description": "学校（仅校园趣事分类需要）",
+            "maxLength": 100
+        },
+        "topic": {
+            "bsonType": "string",
+            "description": "话题（仅话题讨论分类需要）",
+            "maxLength": 50
+        },
+        "interest": {
+            "bsonType": "string",
+            "description": "兴趣（仅兴趣专区分类需要）",
+            "maxLength": 50
+        },
+        "images": {
+            "bsonType": "array",
+            "description": "图片列表",
+            "items": {
+                "bsonType": "string"
+            },
+            "maxItems": 9
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "创建时间"
+        },
+        "like_count": {
+            "bsonType": "int",
+            "description": "点赞数",
+            "minimum": 0,
+            "defaultValue": 0
+        },
+        "comment_count": {
+            "bsonType": "int",
+            "description": "评论数",
+            "minimum": 0,
+            "defaultValue": 0
+        },
+        "forward_count": {
+            "bsonType": "int",
+            "description": "转发数",
+            "minimum": 0,
+            "defaultValue": 0
+        },
+        "emotions": {
+            "bsonType": "array",
+            "description": "情绪标签",
+            "items": {
+                "bsonType": "string",
+                "maxLength": 10
+            },
+            "maxItems": 3,
+            "uniqueItems": true
+        },
+        "status": {
+            "bsonType": "int",
+            "description": "帖子状态：0-审核中，1-已通过，2-已拒绝",
+            "minimum": 0,
+            "maximum": 2,
+            "defaultValue": 0
+        }
+    }
+}

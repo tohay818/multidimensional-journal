@@ -1,0 +1,36 @@
+{
+    "bsonType": "object",
+    "required": ["content", "likes", "status", "create_time"],
+    "permission": {
+        "read": true,
+        "create": true,
+        "update": true,
+        "delete": false
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "content": {
+            "bsonType": "string",
+            "description": "梗的内容"
+        },
+        "likes": {
+            "bsonType": "int",
+            "description": "点赞数"
+        },
+        "status": {
+            "bsonType": "string",
+            "description": "审核状态：pending-待审核，approved-已通过，rejected-已拒绝",
+            "enum": ["pending", "approved", "rejected"]
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "发布时间"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "发布用户ID"
+        }
+    }
+} 

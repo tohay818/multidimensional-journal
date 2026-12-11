@@ -1,0 +1,151 @@
+{
+    "bsonType": "object",
+    "required": ["phone", "password"],
+    "permission": {
+        "read": true,
+        "create": true,
+        "update": true,
+        "delete": false
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "phone": {
+            "bsonType": "string",
+            "description": "手机号或管理员账号",
+            "pattern": "^(1[3-9]\\d{9}|adminCN818_\\d{3})$",
+            "uniqueItems": true
+        },
+        "password": {
+            "bsonType": "string",
+            "description": "密码",
+            "minLength": 8,
+            "maxLength": 16
+        },
+        "loginStatus": {
+            "bsonType": "bool",
+            "description": "登录状态",
+            "defaultValue": false
+        },
+        "token": {
+            "description": "用户登录令牌",
+            "title": "登录令牌"
+        },
+        "tokenExpireTime": {
+            "bsonType": "timestamp",
+            "description": "令牌过期时间"
+        },
+        "deviceId": {
+            "bsonType": "string",
+            "description": "设备标识",
+            "title": "设备标识"
+        },
+        "nickname": {
+            "bsonType": "string",
+            "description": "昵称",
+            "defaultValue": ""
+        },
+        "avatar": {
+            "bsonType": "string",
+            "description": "头像",
+            "defaultValue": ""
+        },
+        "birthday": {
+            "bsonType": "string",
+            "description": "生日",
+            "defaultValue": ""
+        },
+        "age": {
+            "bsonType": "int",
+            "description": "年龄",
+            "defaultValue": 0
+        },
+        "constellation": {
+            "bsonType": "string",
+            "description": "星座",
+            "defaultValue": "",
+            "enum": [
+                "白羊座", "金牛座", "双子座", "巨蟹座",
+                "狮子座", "处女座", "天秤座", "天蝎座",
+                "射手座", "摩羯座", "水瓶座", "双鱼座"
+            ]
+        },
+        "education": {
+            "bsonType": "string",
+            "description": "学历",
+            "enum": ["本科", "硕士", "博士"],
+            "defaultValue": ""
+        },
+        "grade": {
+            "bsonType": "string",
+            "description": "年级",
+            "defaultValue": "",
+            "enum": ["大一", "大二", "大三", "大四", "研一", "研二", "研三", "博一", "博二", "博三", "博四"]
+        },
+        "major": {
+            "bsonType": "string",
+            "description": "专业",
+            "defaultValue": ""
+        },
+        "university": {
+            "bsonType": "string",
+            "description": "学校",
+            "defaultValue": ""
+        },
+        "gender": {
+            "bsonType": "string",
+            "description": "性别",
+            "defaultValue": "",
+            "enum": ["男", "女"]
+        },
+        "mbti": {
+            "bsonType": "string",
+            "description": "MBTI性格类型",
+            "enum": [
+                "ISTJ", "ISFJ", "INFJ", "INTJ",
+                "ISTP", "ISFP", "INFP", "INTP",
+                "ESTP", "ESFP", "ENFP", "ENTP",
+                "ESTJ", "ESFJ", "ENFJ", "ENTJ"
+            ],
+            "defaultValue": ""
+        },
+        "motto": {
+            "bsonType": "string",
+            "description": "座右铭",
+            "minLength": 1,
+            "maxLength": 20,
+            "defaultValue": ""
+        },
+        "createTime": {
+            "bsonType": "timestamp",
+            "description": "创建时间",
+            "defaultValue": {
+                "$env": "now"
+            }
+        },
+        "lastLoginTime": {
+            "bsonType": "timestamp",
+            "description": "最后登录时间"
+        },
+        "points": {
+            "bsonType": "int",
+            "description": "积分",
+            "defaultValue": 0
+        },
+        "hasCompletedProfile": {
+            "bsonType": "bool",
+            "description": "是否已完善个人资料",
+            "defaultValue": false
+        },
+        "isAdmin": {
+            "bsonType": "bool",
+            "description": "是否是管理员",
+            "defaultValue": false
+        },
+		"role":{
+			"bsonType": "string",
+			"description": "角色"
+		}
+    }
+} 

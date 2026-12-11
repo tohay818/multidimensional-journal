@@ -1,0 +1,45 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "type","update_time"],
+    "permission": {
+        "read": "true",
+        "create": "true",
+        "update": "true",
+        "delete": "true"
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "用户ID，用于关联用户"
+        },
+		"type": {
+		    "bsonType": "string",
+		    "description": "饮食记录/睡眠记录",
+		    "enum": ["饮食记录", "睡眠记录"]
+		},
+		"stage":{
+			"bsonType": "string",
+			"description": "餐型（饮食记录）"
+		},
+        "content": {
+            "bsonType": "string",
+            "description": "食物（饮食记录）",
+            "maxLength": 30
+        },
+        "amount": {
+            "bsonType": "number",
+            "description": "金额（饮食记录）"
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "创建时间"
+        },
+        "update_time": {
+            "bsonType": "timestamp",
+            "description": "更新时间"
+        }
+    }
+} 

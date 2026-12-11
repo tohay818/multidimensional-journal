@@ -1,0 +1,46 @@
+{
+    "bsonType": "object",
+    "required": ["user_id", "content", "type","update_time"],
+    "permission": {
+        "read": "true",
+        "create": "true",
+        "update": "true",
+        "delete": "true"
+    },
+    "properties": {
+        "_id": {
+            "description": "ID，系统自动生成"
+        },
+        "user_id": {
+            "bsonType": "string",
+            "description": "用户ID，用于关联用户"
+        },
+        "content": {
+            "bsonType": "string",
+            "description": "流水说明",
+            "maxLength": 50
+        },
+        "type": {
+            "bsonType": "string",
+            "description": "流水类型",
+            "enum": ["支出", "收入"]
+        },
+        "amount": {
+            "bsonType": "number",
+            "description": "金额"
+        },
+        "create_time": {
+            "bsonType": "timestamp",
+            "description": "创建时间"
+        },
+        "update_time": {
+            "bsonType": "timestamp",
+            "description": "更新时间"
+        },
+        "recordType": {
+            "bsonType": "string",
+            "title": "记录类型",
+            "description": "支出/收入类型，如：餐饮、交通、工资等"
+        }
+    }
+} 

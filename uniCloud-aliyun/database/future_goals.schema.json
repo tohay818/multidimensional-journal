@@ -1,0 +1,47 @@
+{
+	"bsonType": "object",
+	"required": ["user_id", "title", "update_time"],
+	"permission": {
+		"read": true,
+		"create": true,
+		"update": true,
+		"delete": true
+	},
+	"properties": {
+		"_id": {
+			"description": "ID，系统自动生成"
+		},
+		"user_id": {
+			"bsonType": "string",
+			"description": "用户ID，用于关联用户"
+		},
+		"title": {
+			"bsonType": "string",
+			"description": "目标标题",
+			"maxLength": 100
+		},
+		"description": {
+			"bsonType": "string",
+			"description": "目标描述",
+			"maxLength": 5000
+		},
+		"target_date": {
+			"bsonType": "timestamp",
+			"description": "目标完成日期"
+		},
+		"status": {
+			"bsonType": "int",
+			"description": "目标状态：0-进行中，1-已实现，2-已延期",
+			"minimum": 0,
+			"maximum": 2
+		},
+		"create_time": {
+			"bsonType": "timestamp",
+			"description": "创建时间"
+		},
+		"update_time": {
+			"bsonType": "timestamp",
+			"description": "更新时间"
+		}
+	}
+} 
